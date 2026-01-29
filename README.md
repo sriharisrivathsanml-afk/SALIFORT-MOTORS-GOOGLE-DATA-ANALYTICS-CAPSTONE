@@ -27,7 +27,8 @@ The dataset consists of 14,999 rows and 10 columns . The descriptions of the col
     10. salary -> The employee's salary
 
 ## **SOLUTION PROCESS**
-Import Modules -> Exploratory Data Analysis -> Train Models -> Test and Validate Models -> Deploy the best model
+* Import Modules -> Exploratory Data Analysis -> Train Models -> Test and Validate Models -> Deploy the best model
+* Libraries Used : Numpy , Pandas , Matplotlib , Seaborn , statsmodels, Scikit - Learn, xgboost
 
 # **LINKS**
 Google Colab Notebook Link : https://colab.research.google.com/drive/1CWCPz3ZdqOWuW1dBeVuCQpWFB3Bfb-3p?usp=sharing
